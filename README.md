@@ -1,19 +1,31 @@
-Komut satırına giriş
- 'cd', 'dizin değiştir' anlamına gelir.
- Dosya ve dizinleri listele: Windows'da ; "> dir" komutudur.
- Geçerli dizini değiştir: Windows'da; "> cd Desktop" komutudur.
- practiceBu küçük komut , masaüstünüzde aynı isimde bir klasör oluşturacaktır .
- Masaüstünüze bakarak veya lsbir dirkomut çalıştırarak orada olup olmadığını kontrol edebilirsiniz! 
-  Temizleme: Windows'da "> cd .." komutud
+# Django Notes – Getting Started
 
+My study notes from the first steps of learning **Django**.
 
-Django nedir?
-Django (/ˈdʒæŋɡoʊ/ jang-goh ), Python ile yazılmış, ücretsiz ve açık kaynaklı bir web uygulama çerçevesidir.
-Web çerçevesi, web sitelerini daha hızlı ve kolay bir şekilde geliştirmenize yardımcı olan bir dizi bileşendir.
+## 1. Command line basics (Windows)
 
-Bir web sitesi oluştururken, her zaman benzer bir dizi bileşene ihtiyacınız vardır: 
-kullanıcı kimlik doğrulamasını (kayıt olma, oturum açma, oturum kapatma) yönetmenin bir yolu, web siteniz için bir yönetim paneli, formlar, dosya yükleme yöntemi vb.
+| Task | Command |
+|---|---|
+| Change directory | `cd Desktop` |
+| List files and folders | `dir` |
+| Create a folder | `mkdir practice` |
+| Go up one level | `cd ..` |
 
-Neyse ki, diğer insanlar uzun zaman önce web geliştiricilerinin yeni bir site oluştururken benzer sorunlarla karşılaştığını fark ettiler ve bir araya gelerek size kullanıma hazır bileşenler sunan çerçeveler (Django bunlardan biri) oluşturdular.
-Çerçeveler, sıfırdan bir şey icat etme zorunluluğundan sizi kurtarmak ve yeni bir site oluştururken ortaya çıkan bazı ek maliyetleri azaltmaya yardımcı olmak için vardır
+After running `mkdir practice`, a new folder appears on your desktop — you can check it by looking at the desktop or by running `dir`.
 
+## 2. What is Django?
+
+**Django** (pronounced *jang-goh*) is a free, open-source web application framework written in Python.
+
+A web framework is a set of components that helps you build websites faster and more easily. Almost every website needs the same building blocks:
+
+- User authentication (sign up, log in, log out)
+- An admin panel to manage the site
+- Forms
+- File uploads
+
+Developers noticed long ago that they kept solving the same problems for every new site, so they built frameworks like Django that provide these components ready to use. Frameworks save you from reinventing the wheel and reduce the overhead of starting a new project.
+
+## Related project
+
+- [my-first-blog](https://github.com/metehannbult-spec/my-first-blog) – a blog application I built with Django
